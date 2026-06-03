@@ -1,7 +1,11 @@
-# Build outputs / binaries
-client
-name_server
-storage_server
+# Build outputs / binaries (root-level files only, not directories)
+/client
+!/client.c
+/name_server
+!/name_server/
+/storage_server
+!/storage_server/
+!/storage_server.c
 *.o
 *.out
 *.obj
